@@ -19,6 +19,7 @@ import elektrykiUsa from "@/assets/blog/elektryki-usa.webp";
 import importZdalny from "@/assets/blog/import-zdalny.webp";
 import ograniczeniaElektryczne from "@/assets/blog/ograniczenia-elektryczne.webp";
 import windowSticker from "@/assets/blog/window-sticker.webp";
+import zgloszenieSzkody from "@/assets/blog/zgloszenie-szkody.webp";
 
 export interface BlogPost {
   slug: string;
@@ -33,6 +34,27 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "terminowe-zglaszanie-szkod-ubezpieczeniowych",
+    title: "Terminowe zgłaszanie szkód ubezpieczeniowych / Timely Reporting of Insurance Claims",
+    excerpt: "Jeśli pojazd uległ uszkodzeniu podczas transportu, szkodę ubezpieczeniową należy zgłosić w ciągu 60 dni kalendarzowych od dnia otwarcia kontenera. Późniejsze zgłoszenia nie będą rozpatrywane.",
+    date: "2026-12-22",
+    image: zgloszenieSzkody,
+    images: [
+      { src: zgloszenieSzkody, alt: "Kontrola samochodu pod kątem szkody transportowej po otwarciu kontenera" },
+    ],
+    metaDescription: "Szkodę ubezpieczeniową powstałą podczas transportu pojazdu należy zgłosić w ciągu 60 dni kalendarzowych od dnia otwarcia kontenera.",
+    keywords: ["szkoda transportowa", "zgłoszenie szkody ubezpieczeniowej", "transport auta z USA", "60 dni na zgłoszenie szkody"],
+    content: `## Drodzy Partnerzy AUTA Z AMERYKI USA
+
+Prosimy pamiętać, że jeśli pojazd uległ uszkodzeniu podczas transportu, **szkodę ubezpieczeniową należy zgłosić w ciągu 60 dni kalendarzowych od dnia otwarcia kontenera.**
+
+**Zgłoszenia dokonane po upływie tego terminu nie będą rozpatrywane.**
+
+Dziękujemy za zrozumienie i współpracę.
+
+**Zespół Auta z Ameryki USA**`
+  },
   {
     slug: "uruchomilismy-nowe-narzedzie-do-kontroli-samochodow-window-sticker",
     title: "Window Sticker – nowe narzędzie do kontroli samochodów",
