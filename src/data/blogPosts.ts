@@ -20,6 +20,7 @@ import importZdalny from "@/assets/blog/import-zdalny.webp";
 import ograniczeniaElektryczne from "@/assets/blog/ograniczenia-elektryczne.webp";
 import windowSticker from "@/assets/blog/window-sticker.webp";
 import zgloszenieSzkody from "@/assets/blog/zgloszenie-szkody.webp";
+import iaaiBuyNow from "@/assets/blog/iaai-buy-now.webp";
 
 export interface BlogPost {
   slug: string;
@@ -34,6 +35,25 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "nowa-funkcjonalnosc-aukcji-iaai-buy-now",
+    title: "Nowa funkcjonalność aukcji IAAI | New IAAI Auction Feature",
+    excerpt: "Na aukcjach IAA pojawiła się nowa oferta BUY NOW. Sprawdź, kiedy otrzymasz ekskluzywną możliwość zakupu pojazdu i jak działa godzinne pierwszeństwo zakupu.",
+    date: "2026-12-22",
+    image: iaaiBuyNow,
+    images: [
+      { src: iaaiBuyNow, alt: "Zakup samochodu przez internet w ramach oferty BUY NOW na aukcji IAA" },
+    ],
+    metaDescription: "Nowa oferta BUY NOW na aukcjach IAA. Najwyższa oferta poniżej Reserve Price i status Pending mogą dać godzinne pierwszeństwo zakupu pojazdu.",
+    keywords: ["IAA BUY NOW", "aukcje IAAI", "Reserve Price", "status Pending", "zakup auta z USA"],
+    content: `## Nowa oferta BUY NOW na aukcjach IAA
+
+Z przyjemnością informujemy, że na aukcjach IAA pojawiła się nowa oferta **BUY NOW**, która umożliwia Państwu zakup pojazdu przed innymi kupującymi.
+
+Jeśli Państwa ostateczna oferta będzie najwyższa na aukcji, ale nie osiągnie ceny minimalnej (**Reserve Price**) ustalonej przez sprzedającego, a pojazd otrzyma status **Pending**, bezpośrednio po zakończeniu aukcji otrzymają Państwo ekskluzywną ofertę **BUY NOW**.
+
+Przez **godzinę** będą Państwo mieli pierwszeństwo zakupu pojazdu po zaproponowanej cenie. Po upływie tego czasu oferta stanie się dostępna również dla innych kupujących.`
+  },
   {
     slug: "terminowe-zglaszanie-szkod-ubezpieczeniowych",
     title: "Terminowe zgłaszanie szkód ubezpieczeniowych / Timely Reporting of Insurance Claims",
